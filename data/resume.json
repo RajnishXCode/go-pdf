@@ -1,0 +1,85 @@
+{
+  "name": "Rajnish Tripathi",
+  "email": "rajnisht@google.com",
+  "phone": "+91 9500000000",
+  "summary": "Software Developer with experience building full-stack applications, Web3 platforms, decentralized applications, and blockchain-based systems. Experienced in React.js, React Native, Node.js, Rust, Motoko, PostgreSQL, and Internet Computer technologies, with experience owning features, designing backend flows, integrating smart contracts, and collaborating with development teams.",
+  "education": [
+    {
+      "degree": "Bachelor of Computer Science and Engineering Honors (B.Tech CSE Hons.)",
+      "institution": "Lovely Professional University, Jalandhar, India",
+      "graduation_year": "November 2024",
+      "marks": "CGPA: 7.57"
+    }
+  ],
+  "experience": [
+    {
+      "company": "QuadB Technologies",
+      "position": "Software Developer (SDE - 2)",
+      "start_date": "October 2024",
+      "end_date": "June 2025",
+      "responsibilities": [
+        "Built and maintained multiple Web3 applications using React Native, React.js, Node.js, Rust, and Motoko on the Internet Computer.",
+        "Contributed to a decentralized Airbnb-style booking application and a dating platform, working across UI/UX, backend flows, and smart contract integration.",
+        "Led a DAO project with weekly activity tracking, token distribution, and SNS DAO governance features.",
+        "Developed a crypto vault and campaign system with secure tracking and financial logic implemented through Rust-based smart contracts.",
+        "Managed feature development, architecture, and collaboration with junior developers across multiple Web3 initiatives."
+      ]
+    },
+    {
+      "company": "QuadB Technologies",
+      "position": "Full Stack Developer Intern",
+      "start_date": "April 2024",
+      "end_date": "October 2024",
+      "responsibilities": [
+        "Contributed to production-level projects using React Native, Node.js, and Rust.",
+        "Owned development of a cross-platform application as a solo developer during the first three months.",
+        "Led a team of interns during a subsequent project, handling client meetings, sprint planning, and technical guidance.",
+        "Built features for decentralized platforms on the Internet Computer using Motoko and Rust smart contracts.",
+        "Recognized for performance and promoted directly to SDE-2."
+      ]
+    }
+  ],
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "SQL",
+    "React.js",
+    "React Native",
+    "Expo",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "Internet Computer (ICP)",
+    "Canisters",
+    "SNS DAO",
+    "Tokenomics",
+    "PostgreSQL",
+    "MongoDB",
+    "Firebase",
+    "Git",
+    "Docker",
+    "Postman",
+    "Figma",
+    "VS Code",
+    "Team Leadership",
+    "Agile Methodology",
+    "Cross-Functional Collaboration"
+  ],
+  "projects": [
+    {
+      "type": "Personal",
+      "title": "RentSpace",
+      "description": "Airbnb-style rental application built on the Internet Computer blockchain.",
+      "role": "Backend",
+      "tech_stack": [
+        "React Native",
+        "Motoko",
+        "Express",
+        "Node.js"
+      ],
+      "link": "http://rentspace.xyz"
+    }
+  ]
+}
